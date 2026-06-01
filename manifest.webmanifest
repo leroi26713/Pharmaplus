@@ -1,0 +1,18 @@
+{
+  "name": "PharmaPlus",
+  "short_name": "PharmaPlus",
+  "description": "Prototype de recherche de medicaments et de pharmacies a proximite.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F9FC",
+  "theme_color": "#1A2B5F",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./logo-pharmaplus.svg",
+      "sizes": "320x88",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

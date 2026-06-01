@@ -1,0 +1,318 @@
+{
+  "sourceName": "Referentiel produits PharmaPlus",
+  "updatedAt": "2026-06-01",
+  "items": [
+    {
+      "id": "paracetamol-500",
+      "name": "Paracetamol 500mg",
+      "dci": "Paracetamol",
+      "category": "Antalgique / Antipyretique",
+      "desc": "Douleur et fievre",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "amoxicilline-1g",
+      "name": "Amoxicilline 1g",
+      "dci": "Amoxicilline",
+      "category": "Antibiotique",
+      "desc": "Antibiotique beta-lactamine",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "ibuprofene-400",
+      "name": "Ibuprofene 400mg",
+      "dci": "Ibuprofene",
+      "category": "Anti-inflammatoire",
+      "desc": "Anti-inflammatoire / Antalgique",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "metformine-500",
+      "name": "Metformine 500mg",
+      "dci": "Metformine",
+      "category": "Antidiabetique oral",
+      "desc": "Traitement du diabete de type 2",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "amlodipine-5",
+      "name": "Amlodipine 5mg",
+      "dci": "Amlodipine",
+      "category": "Antihypertenseur",
+      "desc": "Traitement de l'hypertension arterielle",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "cotrimoxazole",
+      "name": "Cotrimoxazole",
+      "dci": "Sulfamethoxazole + Trimethoprime",
+      "category": "Antibiotique",
+      "desc": "Association antibiotique",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "artemether-lumefantrine",
+      "name": "Artemether-Lumefantrine",
+      "dci": "Artemether + Lumefantrine",
+      "category": "Antipaludeen",
+      "desc": "Traitement du paludisme",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "salbutamol-spray",
+      "name": "Salbutamol spray",
+      "dci": "Salbutamol",
+      "category": "Bronchodilatateur",
+      "desc": "Inhalateur pour crise d'asthme",
+      "icon": "ti-needle"
+    },
+    {
+      "id": "metronidazole-500",
+      "name": "Metronidazole 500mg",
+      "dci": "Metronidazole",
+      "category": "Antibiotique / Antiprotozoaire",
+      "desc": "Infections anaerobies et parasitaires",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "azithromycine-500",
+      "name": "Azithromycine 500mg",
+      "dci": "Azithromycine",
+      "category": "Antibiotique",
+      "desc": "Macrolide",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "ceftriaxone-1g",
+      "name": "Ceftriaxone 1g injectable",
+      "dci": "Ceftriaxone",
+      "category": "Antibiotique injectable",
+      "desc": "Cephalosporine de 3e generation",
+      "icon": "ti-needle"
+    },
+    {
+      "id": "ciprofloxacine-500",
+      "name": "Ciprofloxacine 500mg",
+      "dci": "Ciprofloxacine",
+      "category": "Antibiotique",
+      "desc": "Fluoroquinolone",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "doxycycline-100",
+      "name": "Doxycycline 100mg",
+      "dci": "Doxycycline",
+      "category": "Antibiotique",
+      "desc": "Cycline",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "omeprazole-20",
+      "name": "Omeprazole 20mg",
+      "dci": "Omeprazole",
+      "category": "Gastro-enterologie",
+      "desc": "Inhibiteur de la pompe a protons",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "losartan-50",
+      "name": "Losartan 50mg",
+      "dci": "Losartan",
+      "category": "Antihypertenseur",
+      "desc": "Antagoniste des recepteurs de l'angiotensine II",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "hydrochlorothiazide-25",
+      "name": "Hydrochlorothiazide 25mg",
+      "dci": "Hydrochlorothiazide",
+      "category": "Diuretique",
+      "desc": "Traitement de l'hypertension et des oedemes",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "captopril-25",
+      "name": "Captopril 25mg",
+      "dci": "Captopril",
+      "category": "Antihypertenseur",
+      "desc": "Inhibiteur de l'enzyme de conversion",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "glibenclamide-5",
+      "name": "Glibenclamide 5mg",
+      "dci": "Glibenclamide",
+      "category": "Antidiabetique oral",
+      "desc": "Sulfamide hypoglycemiant",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "insuline-rapide",
+      "name": "Insuline rapide",
+      "dci": "Insuline humaine soluble",
+      "category": "Diabete",
+      "desc": "Traitement injectable du diabete",
+      "icon": "ti-needle"
+    },
+    {
+      "id": "ors-sachets",
+      "name": "Sels de rehydratation orale",
+      "dci": "SRO",
+      "category": "Rehydratation",
+      "desc": "Solution de rehydratation orale",
+      "icon": "ti-package"
+    },
+    {
+      "id": "zinc-20",
+      "name": "Zinc 20mg",
+      "dci": "Zinc sulfate",
+      "category": "Supplement",
+      "desc": "Traitement adjuvant des diarrhees",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "fer-acide-folique",
+      "name": "Fer + Acide folique",
+      "dci": "Fer + Acide folique",
+      "category": "Supplement",
+      "desc": "Prevention et traitement de l'anemie",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "vitamine-c",
+      "name": "Vitamine C",
+      "dci": "Acide ascorbique",
+      "category": "Vitamine",
+      "desc": "Supplement vitaminique",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "chlorpheniramine-4",
+      "name": "Chlorpheniramine 4mg",
+      "dci": "Chlorpheniramine",
+      "category": "Antihistaminique",
+      "desc": "Allergies",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "cetirizine-10",
+      "name": "Cetirizine 10mg",
+      "dci": "Cetirizine",
+      "category": "Antihistaminique",
+      "desc": "Rhinite allergique et urticaire",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "prednisolone-5",
+      "name": "Prednisolone 5mg",
+      "dci": "Prednisolone",
+      "category": "Corticoide",
+      "desc": "Anti-inflammatoire steroidien",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "diclofenac-50",
+      "name": "Diclofenac 50mg",
+      "dci": "Diclofenac",
+      "category": "Anti-inflammatoire",
+      "desc": "Douleurs et inflammation",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "tramadol-50",
+      "name": "Tramadol 50mg",
+      "dci": "Tramadol",
+      "category": "Antalgique",
+      "desc": "Douleur moderee a severe",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "morphine-inj",
+      "name": "Morphine injectable",
+      "dci": "Morphine",
+      "category": "Antalgique opioide",
+      "desc": "Douleur severe, usage controle",
+      "icon": "ti-needle"
+    },
+    {
+      "id": "diazepam-5",
+      "name": "Diazepam 5mg",
+      "dci": "Diazepam",
+      "category": "Neurologie",
+      "desc": "Benzodiazepine, usage controle",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "artesunate-inj",
+      "name": "Artesunate injectable",
+      "dci": "Artesunate",
+      "category": "Antipaludeen",
+      "desc": "Paludisme severe",
+      "icon": "ti-needle"
+    },
+    {
+      "id": "quinine-inj",
+      "name": "Quinine injectable",
+      "dci": "Quinine",
+      "category": "Antipaludeen",
+      "desc": "Traitement injectable du paludisme",
+      "icon": "ti-needle"
+    },
+    {
+      "id": "albendazole-400",
+      "name": "Albendazole 400mg",
+      "dci": "Albendazole",
+      "category": "Antiparasitaire",
+      "desc": "Vermifuge",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "mebendazole-100",
+      "name": "Mebendazole 100mg",
+      "dci": "Mebendazole",
+      "category": "Antiparasitaire",
+      "desc": "Vermifuge",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "clotrimazole-ovule",
+      "name": "Clotrimazole ovule",
+      "dci": "Clotrimazole",
+      "category": "Antifongique",
+      "desc": "Mycoses vaginales",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "fluconazole-150",
+      "name": "Fluconazole 150mg",
+      "dci": "Fluconazole",
+      "category": "Antifongique",
+      "desc": "Antifongique systemique",
+      "icon": "ti-pill"
+    },
+    {
+      "id": "seringue-5ml",
+      "name": "Seringue sterile 5ml",
+      "dci": "Dispositif medical",
+      "category": "Dispositif medical",
+      "desc": "Seringue sterile a usage unique",
+      "icon": "ti-needle"
+    },
+    {
+      "id": "gants-steriles",
+      "name": "Gants steriles",
+      "dci": "Dispositif medical",
+      "category": "Dispositif medical",
+      "desc": "Gants medicaux steriles",
+      "icon": "ti-package"
+    },
+    {
+      "id": "test-paludisme",
+      "name": "Test rapide paludisme",
+      "dci": "TDR paludisme",
+      "category": "Diagnostic",
+      "desc": "Test de diagnostic rapide",
+      "icon": "ti-package"
+    }
+  ]
+}

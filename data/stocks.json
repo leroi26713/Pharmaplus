@@ -1,0 +1,55 @@
+{
+  "sourceName": "Stocks partenaires",
+  "updatedAt": "2026-06-01",
+  "notes": "Ces disponibilites doivent venir d'une API pharmacie ou d'un export CSV/Excel valide par la pharmacie. Le prototype contient des exemples non temps reel.",
+  "items": [
+    {
+      "pharmacyId": "pharmacie-citrus",
+      "productId": "paracetamol-500",
+      "available": true,
+      "quantity": 24,
+      "updatedAt": "2026-06-01T09:00:00Z",
+      "source": "manual-demo"
+    },
+    {
+      "pharmacyId": "pharmacie-citrus",
+      "productId": "amoxicilline-1g",
+      "available": true,
+      "quantity": 8,
+      "updatedAt": "2026-06-01T09:00:00Z",
+      "source": "manual-demo"
+    },
+    {
+      "pharmacyId": "pharmacie-forever",
+      "productId": "paracetamol-500",
+      "available": true,
+      "quantity": 40,
+      "updatedAt": "2026-06-01T09:00:00Z",
+      "source": "manual-demo"
+    },
+    {
+      "pharmacyId": "pharmacie-forever",
+      "productId": "artemether-lumefantrine",
+      "available": true,
+      "quantity": 12,
+      "updatedAt": "2026-06-01T09:00:00Z",
+      "source": "manual-demo"
+    },
+    {
+      "pharmacyId": "pharmacie-le-rocher",
+      "productId": "ibuprofene-400",
+      "available": true,
+      "quantity": 15,
+      "updatedAt": "2026-06-01T09:00:00Z",
+      "source": "manual-demo"
+    },
+    {
+      "pharmacyId": "pharmacie-veronique",
+      "productId": "salbutamol-spray",
+      "available": true,
+      "quantity": 6,
+      "updatedAt": "2026-06-01T09:00:00Z",
+      "source": "manual-demo"
+    }
+  ]
+}

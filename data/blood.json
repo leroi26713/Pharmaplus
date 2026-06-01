@@ -1,0 +1,76 @@
+{
+  "sourceName": "CNTS / CRTS / PCD",
+  "source": "https://sante.gouv.tg/",
+  "updatedAt": "2026-06-01",
+  "notes": "Jeu de donnees de demonstration. Les niveaux de sang doivent etre alimentes par le CNTS, CRTS ou les postes de collecte/distribution. Ne pas utiliser pour une decision medicale sans confirmation.",
+  "items": [
+    {
+      "id": "cnts-lome",
+      "name": "CNTS Lome",
+      "address": "Tokoin Doumassesse, Lome",
+      "phone": "+228 22 21 64 30",
+      "updatedAt": "A confirmer par le CNTS",
+      "stock": {
+        "O+": { "units": 18, "status": "available" },
+        "O-": { "units": 2, "status": "critical" },
+        "A+": { "units": 10, "status": "available" },
+        "A-": { "units": 1, "status": "critical" },
+        "B+": { "units": 7, "status": "low" },
+        "B-": { "units": 2, "status": "critical" },
+        "AB+": { "units": 5, "status": "low" },
+        "AB-": { "units": 1, "status": "critical" }
+      }
+    },
+    {
+      "id": "crts-sokode",
+      "name": "CRTS Sokode",
+      "address": "Sokode, Region Centrale",
+      "phone": "Contact a confirmer",
+      "updatedAt": "A confirmer par le CRTS",
+      "stock": {
+        "O+": { "units": 8, "status": "low" },
+        "O-": { "units": 1, "status": "critical" },
+        "A+": { "units": 6, "status": "low" },
+        "A-": { "units": 0, "status": "critical" },
+        "B+": { "units": 4, "status": "low" },
+        "B-": { "units": 0, "status": "critical" },
+        "AB+": { "units": 2, "status": "critical" },
+        "AB-": { "units": 0, "status": "critical" }
+      }
+    },
+    {
+      "id": "pcd-kara",
+      "name": "Poste collecte/distribution Kara",
+      "address": "Kara",
+      "phone": "Contact a confirmer",
+      "updatedAt": "A confirmer",
+      "stock": {
+        "O+": { "units": null, "status": "unknown" },
+        "O-": { "units": null, "status": "unknown" },
+        "A+": { "units": null, "status": "unknown" },
+        "A-": { "units": null, "status": "unknown" },
+        "B+": { "units": null, "status": "unknown" },
+        "B-": { "units": null, "status": "unknown" },
+        "AB+": { "units": null, "status": "unknown" },
+        "AB-": { "units": null, "status": "unknown" }
+      }
+    },
+    {
+      "id": "pcd-atakpame",
+      "name": "Poste collecte/distribution Atakpame",
+      "address": "Atakpame",
+      "phone": "Contact a confirmer",
+      "updatedAt": "A confirmer",
+      "stock": {
+        "O+": { "units": null, "status": "unknown" },
+        "O-": { "units": null, "status": "unknown" },
+        "A+": { "units": null, "status": "unknown" },
+        "A-": { "units": null, "status": "unknown" },
+        "B+": { "units": null, "status": "unknown" },
+        "B-": { "units": null, "status": "unknown" },
+        "AB+": { "units": null, "status": "unknown" },
+        "AB-": { "units": null, "status": "unknown" }
+      }
+    }
+  ]
+}

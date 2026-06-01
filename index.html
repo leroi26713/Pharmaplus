@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#1A2B5F"/>
+<link rel="manifest" href="./manifest.webmanifest"/>
+<link rel="icon" href="./logo-pharmaplus.svg" type="image/svg+xml"/>
+<title>PharmaPlus — Réseau Pharmaceutique Intelligent</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
+<style>
+:root {
+  --navy: #1A2B5F;
+  --navy-dark: #111E45;
+  --navy-soft: #2E3F72;
+  --green: #2ECC40;
+  --green-dark: #22A833;
+  --green-light: #5EE06E;
+  --green-50: #EAF9EC;
+  --green-100: #C5F0CB;
+  --cream: #F8F9FC;
+  --white: #ffffff;
+  --ink: #0D1A2E;
+  --ink-soft: #3A4A6B;
+  --ink-muted: #7A8BAA;
+  --border: rgba(26,43,95,0.10);
+  --border-hover: rgba(26,43,95,0.22);
+  --shadow-sm: 0 2px 8px rgba(26,43,95,0.07);
+  --shadow-md: 0 6px 28px rgba(26,43,95,0.11);
+  --shadow-lg: 0 16px 56px rgba(26,43,95,0.15);
+  --font-head: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+  --radius: 14px;
+  --radius-lg: 20px;
+}
+*, *::before, *::after { box-sizing: border-box; margin:0; padding:0; }
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); background: var(--cream); color: var(--ink); overflow-x: hidden; }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--green); border-radius: 99px; }
+
+/* ── NAV ── */
+nav {
+  position: fixed; top:0; left:0; right:0; z-index:100;
+  display:flex; align-items:center; justify-content:space-between;
+  padding: 0 2.5rem; height: 68px;
+  background: rgba(255,255,255,0.93);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.nav-logo { display:flex; align-items:center; gap:10px; text-decoration:none; }
+.nav-logo img { height: 44px; width: auto; }
+.nav-links { display:flex; align-items:center; gap:1.8rem; }
+.nav-links a { font-family: var(--font-head); font-size:13px; font-weight:500; color:var(--ink-soft); text-decoration:none; letter-spacing:.03em; transition:color .2s; }
+.nav-links a:hover { color:var(--navy); }
+.nav-cta {
+  background: linear-gradient(135deg, var(--navy), var(--navy-soft));
+  color: white !important; padding: 9px 20px; border-radius: 99px;
+  font-size:13px !important; font-weight:600 !important;
+  box-shadow: 0 4px 14px rgba(26,43,95,0.25);
+  transition: transform .15s, box-shadow .2s !important;
+}
+.nav-cta:hover { transform:translateY(-1px); box-shadow: 0 6px 20px rgba(26,43,95,0.32) !important; }
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  padding: 100px 2rem 5rem; text-align:center; position:relative; overflow:hidden;
+}
+.hero-bg { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+.hero-bg-blob {
+  position:absolute; border-radius:50%; filter:blur(80px); opacity:.18;
+}
+.blob1 { width:700px; height:700px; background:var(--navy); top:-250px; right:-200px; }
+.blob2 { width:500px; height:500px; background:var(--green); bottom:-150px; left:-100px; }
+.hero-grid {
+  position:absolute; inset:0;
+  background-image:
+    linear-gradient(rgba(26,43,95,0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26,43,95,0.055) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+.hero-badge {
+  display:inline-flex; align-items:center; gap:7px;
+  background: var(--green-50); border:1px solid var(--green-100);
+  color: var(--green-dark); border-radius:99px; padding:6px 16px;
+  font-family:var(--font-head); font-size:12px; font-weight:600; letter-spacing:.06em;
+  margin-bottom:1.6rem; animation:fadeDown .6s ease both;
+  text-transform:uppercase;
+}
+.hero-badge i { font-size:14px; }
+.hero-title {
+  font-family: var(--font-head); font-size:clamp(38px,6.5vw,70px); line-height:1.1;
+  font-weight:700; letter-spacing:-1px; color:var(--ink); max-width:720px;
+  animation:fadeUp .7s .1s ease both;
+}
+.hero-title .green { color: var(--green-dark); }
+.hero-title .navy { color: var(--navy); }
+.hero-sub {
+  font-size:17px; color:var(--ink-muted); max-width:500px; margin:1.3rem auto 0;
+  line-height:1.75; animation:fadeUp .7s .2s ease both; font-weight:300;
+}
+.hero-actions {
+  display:flex; align-items:center; gap:12px; flex-wrap:wrap; justify-content:center;
+  margin-top:2.2rem; animation:fadeUp .7s .3s ease both;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--green-dark), var(--green));
+  color:white; border:none; border-radius:99px;
+  padding:13px 30px; font-size:15px; font-family:var(--font-head); font-weight:600;
+  cursor:pointer; display:flex; align-items:center; gap:8px;
+  box-shadow: 0 5px 22px rgba(46,204,64,0.35);
+  transition: transform .15s, box-shadow .2s;
+}
+.btn-primary:hover { transform:translateY(-2px); box-shadow:0 8px 28px rgba(46,204,64,0.45); }
+.btn-secondary {
+  background:white; color:var(--navy); border:1.5px solid var(--border-hover);
+  border-radius:99px; padding:12px 24px; font-size:15px;
+  font-family:var(--font-head); font-weight:600;
+  cursor:pointer; display:flex; align-items:center; gap:8px;
+  transition: border-color .2s, transform .15s, box-shadow .2s;
+  box-shadow: var(--shadow-sm);
+}
+.btn-secondary:hover { border-color:var(--navy); transform:translateY(-1px); box-shadow:var(--shadow-md); }
+
+.hero-logo-big {
+  width: 130px; margin-bottom: 1.5rem;
+  animation: fadeDown .6s ease both;
+  filter: drop-shadow(0 8px 24px rgba(26,43,95,0.15));
+}
+
+.hero-stats {
+  display:flex; gap:3rem; flex-wrap:wrap; justify-content:center;
+  margin-top:3rem; animation:fadeUp .7s .4s ease both;
+  padding: 1.5rem 2.5rem; background:white; border-radius:var(--radius-lg);
+  border:1px solid var(--border); box-shadow:var(--shadow-sm);
+}
+.hero-stat { text-align:center; }
+.hero-stat-num { font-family:var(--font-head); font-size:30px; font-weight:700; color:var(--navy); }
+.hero-stat-num span { color:var(--green-dark); }
+.hero-stat-label { font-size:11px; color:var(--ink-muted); text-transform:uppercase; letter-spacing:.1em; margin-top:2px; }
+
+/* ── SEARCH SECTION ── */
+#search { padding:80px 2rem 60px; max-width:900px; margin:0 auto; }
+.section-eyebrow {
+  display:inline-flex; align-items:center; gap:6px;
+  font-family:var(--font-head); font-size:12px; font-weight:600; letter-spacing:.1em;
+  color:var(--green-dark); text-transform:uppercase; margin-bottom:.6rem;
+}
+.section-eyebrow::before { content:''; display:inline-block; width:20px; height:2px; background:var(--green); border-radius:2px; }
+.section-title { font-family:var(--font-head); font-size:clamp(26px,3.5vw,38px); font-weight:700; color:var(--ink); margin-bottom:.5rem; line-height:1.2; }
+.section-sub { font-size:15px; color:var(--ink-muted); margin-bottom:2rem; font-weight:300; }
+
+.search-card {
+  background:white; border:1px solid var(--border); border-radius:var(--radius-lg);
+  padding:32px; box-shadow:var(--shadow-md);
+}
+.search-row { display:flex; gap:10px; align-items:center; position:relative; }
+.search-icon-wrap { position:absolute; left:16px; top:50%; transform:translateY(-50%); color:var(--green-dark); font-size:20px; pointer-events:none; }
+#medInput {
+  flex:1; border:1.5px solid var(--border); border-radius:12px;
+  padding:14px 16px 14px 48px;
+  font-size:15px; font-family:var(--font-body); color:var(--ink);
+  background:var(--cream); outline:none;
+  transition: border-color .2s, box-shadow .2s;
+}
+#medInput:focus { border-color:var(--green); box-shadow:0 0 0 3px rgba(46,204,64,0.12); background:white; }
+#medInput::placeholder { color:var(--ink-muted); }
+.search-btn-main {
+  background: linear-gradient(135deg, var(--navy), var(--navy-soft));
+  color:white; border:none; border-radius:12px;
+  padding:14px 24px; font-size:14px; font-family:var(--font-head); font-weight:600;
+  cursor:pointer; display:flex; align-items:center; gap:8px; white-space:nowrap;
+  box-shadow:0 4px 16px rgba(26,43,95,0.22);
+  transition: background .2s, transform .15s;
+}
+.search-btn-main:hover { transform:translateY(-1px); }
+
+.autocomplete-box {
+  position:absolute; top:calc(100% + 8px); left:0; right:0;
+  background:white; border:1px solid var(--border-hover); border-radius:var(--radius);
+  box-shadow:var(--shadow-lg); z-index:50; overflow:hidden; display:none;
+}
+.ac-item { display:flex; align-items:center; gap:12px; padding:12px 16px; cursor:pointer; transition:background .12s; }
+.ac-item:hover { background:var(--green-50); }
+.ac-icon { width:38px; height:38px; background:var(--green-50); border-radius:10px; display:flex; align-items:center; justify-content:center; color:var(--green-dark); font-size:18px; flex-shrink:0; }
+.ac-name { font-family:var(--font-head); font-size:14px; font-weight:600; color:var(--ink); }
+.ac-desc { font-size:12px; color:var(--ink-muted); margin-top:1px; }
+
+/* FILTERS */
+.filter-bar { display:flex; gap:8px; flex-wrap:wrap; margin:1.5rem 0 1rem; }
+.filter-chip {
+  display:flex; align-items:center; gap:6px; padding:7px 15px;
+  border-radius:99px; font-size:13px; cursor:pointer; border:1.5px solid var(--border);
+  background:white; color:var(--ink-soft); font-family:var(--font-head); font-weight:500;
+  transition:all .15s;
+}
+.filter-chip.active { background:var(--navy); color:white; border-color:var(--navy); }
+.filter-chip i { font-size:14px; }
+
+/* GPS BANNER */
+.gps-banner {
+  display:flex; align-items:center; gap:12px;
+  background: linear-gradient(135deg, var(--green-50), #F0FFF2);
+  border:1px solid var(--green-100); border-radius:var(--radius);
+  padding:14px 18px; margin-bottom:1rem;
+}
+.gps-banner i { color:var(--green-dark); font-size:24px; flex-shrink:0; }
+.gps-text strong { font-family:var(--font-head); font-size:13px; font-weight:600; color:var(--navy); display:block; }
+.gps-text span { font-size:12px; color:var(--green-dark); }
+.gps-activate {
+  margin-left:auto; background:linear-gradient(135deg,var(--green-dark),var(--green));
+  color:white; border:none; border-radius:9px; padding:8px 16px;
+  font-size:13px; font-family:var(--font-head); font-weight:600; cursor:pointer;
+  white-space:nowrap; box-shadow:0 3px 12px rgba(46,204,64,0.3);
+  transition:transform .15s;
+}
+.gps-activate:hover { transform:translateY(-1px); }
+
+/* SELECTED MED */
+.selected-med {
+  display:flex; align-items:center; gap:14px;
+  background:white; border:2px solid var(--green-100); border-radius:var(--radius);
+  padding:14px 18px; margin-bottom:1.25rem;
+  box-shadow: 0 2px 12px rgba(46,204,64,0.1);
+}
+.med-icon-wrap { width:46px; height:46px; background:var(--green-50); border-radius:12px; display:flex; align-items:center; justify-content:center; color:var(--green-dark); font-size:24px; flex-shrink:0; }
+.med-name-big { font-family:var(--font-head); font-size:15px; font-weight:700; color:var(--ink); }
+.med-desc-small { font-size:12px; color:var(--ink-muted); margin-top:3px; }
+.med-count-badge { margin-left:auto; background:var(--green-50); color:var(--green-dark); border-radius:99px; padding:5px 14px; font-size:13px; font-family:var(--font-head); font-weight:600; white-space:nowrap; border:1px solid var(--green-100); }
+
+/* MAP */
+.map-card {
+  background:white; border:1px solid var(--border); border-radius:var(--radius);
+  height:140px; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:6px; cursor:pointer; transition:border-color .2s, box-shadow .2s; margin-bottom:1rem;
+  position:relative; overflow:hidden;
+}
+.map-card::before {
+  content:''; position:absolute; inset:0;
+  background:
+    repeating-linear-gradient(0deg, transparent, transparent 32px, rgba(26,43,95,0.04) 32px, rgba(26,43,95,0.04) 33px),
+    repeating-linear-gradient(90deg, transparent, transparent 32px, rgba(26,43,95,0.04) 32px, rgba(26,43,95,0.04) 33px);
+}
+.map-card:hover { border-color:var(--green); box-shadow:var(--shadow-sm); }
+.map-card i { font-size:30px; color:var(--navy); position:relative; }
+.map-card .map-label { font-family:var(--font-head); font-size:13px; font-weight:600; color:var(--navy); position:relative; }
+.map-card .map-sub { font-size:11px; color:var(--ink-muted); position:relative; }
+
+/* RESULTS HEADER */
+.results-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:.75rem; }
+.results-count { font-size:13px; color:var(--ink-muted); font-family:var(--font-head); }
+.sort-btn { display:flex; align-items:center; gap:5px; font-size:13px; font-family:var(--font-head); font-weight:600; color:var(--navy); background:none; border:none; cursor:pointer; }
+
+/* PHARMACY CARDS */
+.pharm-list { display:flex; flex-direction:column; gap:12px; }
+.pharm-card {
+  background:white; border:1px solid var(--border); border-radius:var(--radius);
+  padding:18px 20px; transition:border-color .2s, box-shadow .2s;
+  animation:fadeUp .35s ease both;
+}
+.pharm-card:hover { border-color:var(--border-hover); box-shadow:var(--shadow-sm); }
+.pharm-top { display:flex; align-items:flex-start; justify-content:space-between; gap:14px; }
+.pharm-name { font-family:var(--font-head); font-size:15px; font-weight:700; color:var(--navy); }
+.pharm-addr { font-size:12px; color:var(--ink-muted); display:flex; align-items:center; gap:4px; margin-top:4px; }
+.badges { display:flex; flex-wrap:wrap; gap:5px; margin-top:8px; }
+.badge { font-size:11px; padding:3px 10px; border-radius:99px; font-weight:600; font-family:var(--font-head); }
+.badge-garde { background:#FEF3C7; color:#92400E; }
+.badge-open { background:#DCFCE7; color:#166534; }
+.badge-closed { background:#FEE2E2; color:#991B1B; }
+.badge-stock { background:var(--green-50); color:var(--green-dark); }
+.badge-rupture { background:#FEE2E2; color:#991B1B; }
+.dist-col { text-align:right; flex-shrink:0; }
+.dist-km { font-family:var(--font-head); font-size:24px; font-weight:700; color:var(--navy); }
+.dist-unit { font-size:11px; color:var(--ink-muted); }
+.pharm-divider { height:1px; background:var(--border); margin:12px 0; }
+.pharm-meta { display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
+.meta-item { display:flex; align-items:center; gap:5px; font-size:12px; color:var(--ink-muted); }
+.meta-item i { font-size:14px; color:var(--green-dark); }
+.pharm-actions { display:flex; gap:8px; margin-top:12px; }
+.act-btn {
+  flex:1; padding:9px 8px; border-radius:10px; font-size:13px;
+  font-family:var(--font-head); font-weight:600;
+  display:flex; align-items:center; justify-content:center; gap:5px;
+  cursor:pointer; border:1.5px solid var(--border); background:white; color:var(--ink-soft);
+  transition:background .12s, border-color .12s;
+}
+.act-btn:hover { background:var(--cream); border-color:var(--border-hover); }
+.act-btn.primary {
+  background:linear-gradient(135deg,var(--navy),var(--navy-soft));
+  color:white; border-color:var(--navy);
+  box-shadow:0 4px 14px rgba(26,43,95,0.2);
+}
+.act-btn.primary:hover { background:linear-gradient(135deg,var(--navy-dark),var(--navy)); }
+.act-btn i { font-size:15px; }
+
+/* BLOOD */
+#blood { padding:80px 2rem 70px; max-width:1000px; margin:0 auto; }
+.blood-card {
+  background:white; border:1px solid var(--border); border-radius:var(--radius-lg);
+  padding:28px; box-shadow:var(--shadow-md);
+}
+.blood-toolbar { display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; align-items:center; margin-bottom:18px; }
+.blood-group-tabs { display:flex; flex-wrap:wrap; gap:8px; }
+.blood-tab {
+  border:1.5px solid var(--border); background:white; color:var(--ink-soft);
+  border-radius:10px; padding:9px 12px; font-family:var(--font-head); font-size:13px;
+  font-weight:600; cursor:pointer;
+}
+.blood-tab.active { background:var(--navy); color:white; border-color:var(--navy); }
+.blood-list { display:grid; gap:12px; }
+.blood-center {
+  border:1px solid var(--border); border-radius:var(--radius); padding:16px 18px;
+  display:grid; grid-template-columns:1fr auto; gap:14px; align-items:start;
+}
+.blood-center-name { font-family:var(--font-head); font-size:15px; font-weight:700; color:var(--navy); }
+.blood-center-meta { margin-top:5px; color:var(--ink-muted); font-size:12px; display:grid; gap:4px; }
+.blood-stock { display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end; }
+.blood-unit {
+  min-width:54px; border-radius:10px; padding:7px 8px; text-align:center;
+  font-family:var(--font-head); border:1px solid var(--border);
+}
+.blood-unit strong { display:block; font-size:13px; color:var(--ink); }
+.blood-unit span { display:block; font-size:11px; margin-top:2px; }
+.blood-ok { background:#DCFCE7; color:#166534; }
+.blood-low { background:#FEF3C7; color:#92400E; }
+.blood-critical { background:#FEE2E2; color:#991B1B; }
+.blood-unknown { background:var(--cream); color:var(--ink-muted); }
+
+/* FEATURES */
+#features { background:linear-gradient(160deg, var(--navy-dark), var(--navy)); padding:90px 2rem; text-align:center; }
+#features .section-eyebrow { color:var(--green-light); }
+#features .section-eyebrow::before { background:var(--green-light); }
+#features .section-title { color:white; }
+#features .section-sub { color:rgba(255,255,255,0.55); }
+.features-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; max-width:960px; margin:2.5rem auto 0; }
+.feature-card {
+  background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.09);
+  border-radius:var(--radius); padding:26px 22px; text-align:left;
+  transition:background .2s, transform .2s;
+}
+.feature-card:hover { background:rgba(255,255,255,0.10); transform:translateY(-3px); }
+.feat-icon { width:46px; height:46px; background:linear-gradient(135deg,var(--green-dark),var(--green)); border-radius:12px; display:flex; align-items:center; justify-content:center; color:white; font-size:22px; margin-bottom:1rem; }
+.feat-title { font-family:var(--font-head); font-size:15px; font-weight:700; color:white; margin-bottom:7px; }
+.feat-desc { font-size:13px; color:rgba(255,255,255,0.55); line-height:1.65; }
+
+/* FOOTER */
+footer { background:var(--ink); padding:44px 2.5rem; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; }
+.footer-logo img { height:38px; width:auto; filter:brightness(0) invert(1); opacity:.85; }
+.footer-copy { font-size:13px; color:rgba(255,255,255,0.35); }
+.footer-links { display:flex; gap:1.5rem; }
+.footer-links a { font-size:13px; font-family:var(--font-head); color:rgba(255,255,255,0.4); text-decoration:none; transition:color .2s; }
+.footer-links a:hover { color:var(--green-light); }
+
+/* EMPTY */
+.empty { text-align:center; padding:3rem 1rem; color:var(--ink-muted); }
+.empty i { font-size:44px; opacity:.25; display:block; margin-bottom:10px; }
+.empty p { font-size:14px; font-family:var(--font-head); }
+
+/* ANIMATIONS */
+@keyframes fadeUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeDown { from { opacity:0; transform:translateY(-12px); } to { opacity:1; transform:translateY(0); } }
+
+@media(max-width:640px) {
+  nav { padding:0 1rem; }
+  .nav-links { display:none; }
+  .hero-stats { gap:1.5rem; padding:1.2rem 1.5rem; }
+  .pharm-actions { flex-wrap:wrap; }
+  .blood-center { grid-template-columns:1fr; }
+  .blood-stock { justify-content:flex-start; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="#">
+    <img src="./logo-pharmaplus.svg" alt="PharmaPlus Logo"/>
+  </a>
+  <div class="nav-links">
+    <a href="#search">Rechercher</a>
+    <a href="#directory">Pharmacies</a>
+    <a href="#blood">Sang</a>
+    <a href="#features">Fonctionnalités</a>
+    <a href="#search" class="nav-cta">Trouver un médicament</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <div class="hero-bg-blob blob1"></div>
+    <div class="hero-bg-blob blob2"></div>
+  </div>
+
+  <img class="hero-logo-big" src="./logo-pharmaplus.svg" alt="PharmaPlus"/>
+
+  <div class="hero-badge"><i class="ti ti-map-pin"></i> Réseau pharmaceutique — Lomé, Togo</div>
+  <h1 class="hero-title">
+    Trouvez votre médicament,<br>
+    <span class="green">en un</span> <span class="navy">instant</span>
+  </h1>
+  <p class="hero-sub">PharmaPlus localise les pharmacies qui ont votre médicament en stock, les plus proches de vous — y compris celles de garde.</p>
+  <div class="hero-actions">
+    <button class="btn-primary" onclick="document.getElementById('search').scrollIntoView({behavior:'smooth'})">
+      <i class="ti ti-search"></i> Rechercher un médicament
+    </button>
+    <button class="btn-secondary" onclick="activateGPS()">
+      <i class="ti ti-current-location"></i> Activer ma position
+    </button>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="hero-stat-num">120<span>+</span></div><div class="hero-stat-label">Pharmacies</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">2 400<span>+</span></div><div class="hero-stat-label">Médicaments</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">24<span>/7</span></div><div class="hero-stat-label">Gardes actives</div></div>
+    <div class="hero-stat"><div class="hero-stat-num">4<span> villes</span></div><div class="hero-stat-label">Couvertes</div></div>
+  </div>
+</section>
+
+<section id="search">
+  <div class="section-eyebrow">Moteur de recherche</div>
+  <h2 class="section-title">Quel médicament cherchez-vous ?</h2>
+  <p class="section-sub">Saisissez le nom commercial ou la dénomination commune internationale (DCI).</p>
+
+  <div class="search-card">
+    <div class="search-row">
+      <i class="ti ti-pill search-icon-wrap"></i>
+      <input type="text" id="medInput" placeholder="Ex : Paracétamol, Artéméther, Amoxicilline…" autocomplete="off" oninput="onType()" onkeydown="if(event.key==='Enter')doSearch()"/>
+      <div class="autocomplete-box" id="acBox"></div>
+      <button class="search-btn-main" onclick="doSearch()"><i class="ti ti-search"></i> Rechercher</button>
+    </div>
+
+    <div id="resultsArea" style="margin-top:1.5rem;display:none;">
+
+      <div class="gps-banner">
+        <i class="ti ti-current-location"></i>
+        <div class="gps-text">
+          <strong id="gpsLabel">Activer la géolocalisation</strong>
+          <span id="gpsSub">Pour voir les pharmacies les plus proches en temps réel</span>
+        </div>
+        <button class="gps-activate" id="gpsBtn" onclick="activateGPS()">Activer</button>
+      </div>
+
+      <div class="selected-med">
+        <div class="med-icon-wrap"><i class="ti ti-pill"></i></div>
+        <div>
+          <div class="med-name-big" id="selMedName"></div>
+          <div class="med-desc-small" id="selMedDesc"></div>
+        </div>
+        <div class="med-count-badge" id="selMedCount"></div>
+      </div>
+
+      <div class="map-card" onclick="openMap()">
+        <i class="ti ti-map-2"></i>
+        <span class="map-label">Voir sur la carte</span>
+        <span class="map-sub" id="mapCount"></span>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-chip active" onclick="setFilter('all',this)"><i class="ti ti-list"></i> Toutes</button>
+        <button class="filter-chip" onclick="setFilter('proche',this)"><i class="ti ti-current-location"></i> Plus proches</button>
+        <button class="filter-chip" onclick="setFilter('garde',this)"><i class="ti ti-moon"></i> De garde</button>
+        <button class="filter-chip" onclick="setFilter('dispo',this)"><i class="ti ti-package"></i> En stock</button>
+        <button class="filter-chip" onclick="setFilter('ouvert',this)"><i class="ti ti-clock"></i> Ouvertes</button>
+      </div>
+
+      <div class="results-header">
+        <span class="results-count" id="resCount"></span>
+        <button class="sort-btn" onclick="setFilter('proche',document.querySelectorAll('.filter-chip')[1])">
+          <i class="ti ti-arrows-sort"></i> Trier par distance
+        </button>
+      </div>
+
+      <div class="pharm-list" id="pharmList"></div>
+    </div>
+
+    <div id="emptyState" style="display:none;" class="empty">
+      <i class="ti ti-search-off"></i>
+      <p id="emptyMsg">Aucun médicament trouvé. Vérifiez l'orthographe.</p>
+    </div>
+  </div>
+</section>
+
+<section id="directory">
+  <div class="section-eyebrow">Annuaire</div>
+  <h2 class="section-title">Pharmacies du Togo</h2>
+  <p class="section-sub">Annuaire charge depuis les donnees officielles/importees. Ajoutez l'export complet ONPT pour afficher toutes les pharmacies agreees.</p>
+  <div class="directory-card">
+    <div class="results-header">
+      <span class="results-count" id="directoryCount"></span>
+      <button class="sort-btn" type="button" id="directorySortBtn"><i class="ti ti-arrows-sort"></i> Trier par distance</button>
+    </div>
+    <div class="pharm-list" id="directoryList"></div>
+  </div>
+</section>
+
+<section id="blood">
+  <div class="section-eyebrow">Banque de sang</div>
+  <h2 class="section-title">Disponibilité du sang</h2>
+  <p class="section-sub">Consultez les centres de transfusion et les groupes sanguins suivis. Les niveaux affichés doivent être confirmés par le CNTS ou le centre concerné.</p>
+
+  <div class="blood-card">
+    <div class="blood-toolbar">
+      <div class="blood-group-tabs" id="bloodGroupTabs"></div>
+      <button class="search-btn-main" type="button" id="bloodRefreshBtn"><i class="ti ti-refresh"></i> Actualiser</button>
+    </div>
+    <div class="blood-list" id="bloodList"></div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="section-eyebrow">Pourquoi PharmaPlus ?</div>
+  <h2 class="section-title">Tout ce dont vous avez besoin</h2>
+  <p class="section-sub">Une seule plateforme pour trouver, localiser et contacter les pharmacies.</p>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feat-icon"><i class="ti ti-search"></i></div>
+      <div class="feat-title">Recherche intelligente</div>
+      <div class="feat-desc">Trouvez n'importe quel médicament par nom commercial ou DCI en quelques secondes.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feat-icon"><i class="ti ti-current-location"></i></div>
+      <div class="feat-title">Géolocalisation réelle</div>
+      <div class="feat-desc">Classement automatique par distance GPS depuis votre position actuelle.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feat-icon"><i class="ti ti-moon"></i></div>
+      <div class="feat-title">Pharmacies de garde</div>
+      <div class="feat-desc">Identifiez instantanément les pharmacies ouvertes 24h/24 près de chez vous.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feat-icon"><i class="ti ti-package"></i></div>
+      <div class="feat-title">Stock en temps réel</div>
+      <div class="feat-desc">Sachez avant de vous déplacer si le médicament est disponible ou en rupture.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">
+    <img src="./logo-pharmaplus.svg" alt="PharmaPlus"/>
+  </div>
+  <div class="footer-copy">© 2026 PharmaPlus. Prototype PWA.</div>
+  <div class="footer-links">
+    <a href="#search">Recherche</a>
+    <a href="#features">Fonctionnalités</a>
+  </div>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>

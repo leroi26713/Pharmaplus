@@ -1,0 +1,3 @@
+centerId,group,units,status,updatedAt,source
+cnts-lome,O+,18,available,2026-06-01T09:00:00Z,cnts-export
+cnts-lome,O-,2,critical,2026-06-01T09:00:00Z,cnts-export

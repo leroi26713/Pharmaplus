@@ -1,0 +1,3 @@
+pharmacyId,productId,available,quantity,updatedAt,source
+pharmacie-citrus,paracetamol-500,true,24,2026-06-01T09:00:00Z,deskpharm-export
+pharmacie-citrus,amoxicilline-1g,true,8,2026-06-01T09:00:00Z,e-pharma-export

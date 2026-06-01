@@ -1,0 +1,64 @@
+{
+  "sourceName": "ONPT / INAM / imports partenaires",
+  "source": "https://www.pharmaciens.tg/our-registry/pharmacies",
+  "updatedAt": "2026-06-01",
+  "notes": "L'ONPT publie l'annuaire officiel des pharmacies agreees. Les donnees ci-dessous sont un jeu exploitable pour l'application; completez-le depuis l'annuaire ONPT, INAM ou les exports partenaires.",
+  "items": [
+    {
+      "id": "pharmacie-citrus",
+      "name": "Pharmacie CITRUS",
+      "address": "Attiegou Carrefour DVA, Grand Contournement",
+      "city": "Lome",
+      "phone": "+228 96 80 09 03",
+      "hours": "Horaires a confirmer",
+      "lat": 6.178,
+      "lon": 1.253,
+      "garde": false,
+      "open": true,
+      "official": true,
+      "source": "https://pharmaciens.tg/our-registry/pharmacies/pharmacie-citrus"
+    },
+    {
+      "id": "pharmacie-forever",
+      "name": "PHARMACIE FOREVER",
+      "address": "01 BP 4884 Lome 1, 52 Avenue des Kondona, face Garage Central Administratif",
+      "city": "Lome",
+      "phone": "+228 22 26 11 77",
+      "hours": "Garde selon calendrier INAM",
+      "lat": 6.137,
+      "lon": 1.222,
+      "garde": true,
+      "open": true,
+      "official": true,
+      "source": "https://www.inam.tg/pharmacies-de-garde/"
+    },
+    {
+      "id": "pharmacie-le-rocher",
+      "name": "PHARMACIE LE ROCHER",
+      "address": "Agoe Zongo, route nationale N1, pres du terrain de golf",
+      "city": "Lome",
+      "phone": "+228 92 30 06 56",
+      "hours": "Garde selon calendrier INAM",
+      "lat": 6.231,
+      "lon": 1.192,
+      "garde": true,
+      "open": true,
+      "official": true,
+      "source": "https://www.inam.tg/pharmacies-de-garde/"
+    },
+    {
+      "id": "pharmacie-veronique",
+      "name": "PHARMACIE VERONIQUE",
+      "address": "Avepozo, en face de l'ecole nationale de gendarmerie",
+      "city": "Lome",
+      "phone": "+228 92 03 40 40",
+      "hours": "Garde selon calendrier INAM",
+      "lat": 6.172,
+      "lon": 1.356,
+      "garde": true,
+      "open": true,
+      "official": true,
+      "source": "https://www.inam.tg/pharmacies-de-garde/"
+    }
+  ]
+}
